@@ -56,16 +56,16 @@
     "icon": "https://raw.githubusercontent.com/im-perativa/stis-uptime/master/assets/sipadu.png",
     "slug": "sipadu-old",
     "status": "down",
-    "uptime": "88.72%",
+    "uptime": "88.71%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "62.92%",
+    "uptimeYear": "62.87%",
     "time": 643,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 833,
+    "timeYear": 836,
     "dailyMinutesDown": {
       "2026-03-03": 212,
       "2026-03-02": 1440,
@@ -108,7 +108,8 @@
       "2026-05-29": 1164,
       "2026-07-25": 350,
       "2026-08-19": 40,
-      "2026-12-02": 1229,
+      "2026-12-03": 41,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -288,7 +289,7 @@
     "timeDay": 2571,
     "timeWeek": 2747,
     "timeMonth": 2732,
-    "timeYear": 2915,
+    "timeYear": 2918,
     "dailyMinutesDown": {
       "2025-12-05": 36,
       "2025-12-16": 20,
@@ -389,7 +390,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-02": 1229,
+      "2026-12-03": 41,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -752,8 +754,7 @@
       "2025-12-07": 1440,
       "2025-12-06": 1440,
       "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-04": 1440
     }
   },
   {
@@ -766,7 +767,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "95.42%",
     "uptimeMonth": "97.36%",
-    "uptimeYear": "78.93%",
+    "uptimeYear": "78.98%",
     "time": 1445,
     "timeDay": 1128,
     "timeWeek": 1227,
@@ -809,7 +810,6 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
       "2026-03-03": 212,
       "2026-03-02": 1440,
       "2026-03-01": 1440,
@@ -885,7 +885,7 @@
     "timeDay": 1705,
     "timeWeek": 1813,
     "timeMonth": 2053,
-    "timeYear": 2591,
+    "timeYear": 2592,
     "dailyMinutesDown": {
       "2025-12-05": 36,
       "2025-12-10": 34,
@@ -958,9 +958,9 @@
     "icon": "https://raw.githubusercontent.com/im-perativa/stis-uptime/master/assets/simpus.png",
     "slug": "simpus-api",
     "status": "up",
-    "uptime": "96.73%",
+    "uptime": "96.74%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "58.24%",
+    "uptimeWeek": "60.73%",
     "uptimeMonth": "58.10%",
     "uptimeYear": "89.63%",
     "time": 1715,
@@ -1055,16 +1055,16 @@
     "url": "https://git.stis.ac.id",
     "icon": "https://icons.duckduckgo.com/ip3/git.stis.ac.id.ico",
     "slug": "gitlab",
-    "status": "down",
-    "uptime": "97.07%",
-    "uptimeDay": "23.88%",
-    "uptimeWeek": "29.91%",
-    "uptimeMonth": "40.17%",
-    "uptimeYear": "88.61%",
-    "time": 2209,
-    "timeDay": 0,
-    "timeWeek": 1706,
-    "timeMonth": 1871,
+    "status": "up",
+    "uptime": "97.06%",
+    "uptimeDay": "7.17%",
+    "uptimeWeek": "27.54%",
+    "uptimeMonth": "40.19%",
+    "uptimeYear": "88.56%",
+    "time": 2208,
+    "timeDay": 1778,
+    "timeWeek": 1707,
+    "timeMonth": 1869,
     "timeYear": 2304,
     "dailyMinutesDown": {
       "2025-12-05": 71,
@@ -1158,7 +1158,8 @@
       "2026-11-29": 1052,
       "2026-12-01": 677,
       "2026-11-30": 1180,
-      "2026-12-02": 1096
+      "2026-12-03": 30,
+      "2026-12-02": 1306
     }
   },
   {
@@ -1176,7 +1177,7 @@
     "timeDay": 741,
     "timeWeek": 859,
     "timeMonth": 949,
-    "timeYear": 1323,
+    "timeYear": 1324,
     "dailyMinutesDown": {
       "2025-12-05": 70,
       "2025-12-16": 20,
@@ -1246,7 +1247,7 @@
     "timeDay": 4089,
     "timeWeek": 3950,
     "timeMonth": 4124,
-    "timeYear": 3845,
+    "timeYear": 3848,
     "dailyMinutesDown": {
       "2025-12-05": 64,
       "2025-12-18": 20,
@@ -1327,7 +1328,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-02": 1230,
+      "2026-12-03": 41,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -1690,8 +1692,7 @@
       "2025-12-07": 1440,
       "2025-12-06": 1440,
       "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-04": 1440
     }
   },
   {
@@ -1709,7 +1710,7 @@
     "timeDay": 1671,
     "timeWeek": 1782,
     "timeMonth": 1825,
-    "timeYear": 1623,
+    "timeYear": 1624,
     "dailyMinutesDown": {
       "2025-12-24": 423,
       "2025-12-23": 1440,
@@ -1774,14 +1775,13 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "95.75%",
     "uptimeMonth": "97.52%",
-    "uptimeYear": "94.51%",
+    "uptimeYear": "94.55%",
     "time": 3123,
     "timeDay": 2649,
     "timeWeek": 3043,
     "timeMonth": 3236,
     "timeYear": 3013,
     "dailyMinutesDown": {
-      "2025-12-03": 238,
       "2025-12-11": 16,
       "2026-03-03": 214,
       "2026-03-02": 1440,
@@ -1837,7 +1837,7 @@
     "timeDay": 3002,
     "timeWeek": 3534,
     "timeMonth": 3499,
-    "timeYear": 4056,
+    "timeYear": 4058,
     "dailyMinutesDown": {
       "2025-12-05": 35,
       "2025-12-09": 32,
@@ -1921,7 +1921,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-02": 1230,
+      "2026-12-03": 42,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -2284,8 +2285,7 @@
       "2025-12-07": 1440,
       "2025-12-06": 1440,
       "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-04": 1440
     }
   },
   {
@@ -2294,16 +2294,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/alumni.stis.ac.id.ico",
     "slug": "web-alumni-stis",
     "status": "down",
-    "uptime": "77.42%",
+    "uptime": "77.41%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "35.46%",
+    "uptimeYear": "35.41%",
     "time": 1569,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 1469,
+    "timeYear": 1468,
     "dailyMinutesDown": {
       "2025-12-05": 35,
       "2025-12-24": 29,
@@ -2373,7 +2373,8 @@
       "2026-05-31": 1440,
       "2026-05-30": 1440,
       "2026-05-29": 1105,
-      "2026-12-02": 1230,
+      "2026-12-03": 42,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
